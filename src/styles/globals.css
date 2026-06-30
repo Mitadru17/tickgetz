@@ -1,0 +1,26 @@
+/* Global animations shared between mobile and desktop */
+@keyframes pulse-dot-global {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.35; transform: scale(0.75); }
+}
+@keyframes ticker-scroll-global {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.live-dot {
+  animation: pulse-dot-global 1.8s ease-in-out infinite;
+}
+
+/* Desktop scrollbar hide */
+.desk-scroll::-webkit-scrollbar { display: none; }
+.desk-scroll { scrollbar-width: none; }
+
+/* Height chain: html → body → #root → desktop layout → main → dash-root */
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Desktop hover transitions */
+* { box-sizing: border-box; }

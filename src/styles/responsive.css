@@ -1,0 +1,247 @@
+/* ══════════════════════════════════════════════════════════════
+   TICGETZ GOLD — RESPONSIVE DESKTOP LAYOUT
+   Breakpoints: 1280 | 1366 | 1440 | 1536 | 1600 | 1728 | 1920 | 2560
+   ══════════════════════════════════════════════════════════════ */
+
+/* ── Sidebar ───────────────────────────────────────────────── */
+.d-sidebar {
+  width: 228px;
+  background: #141416;
+  border-right: 1px solid #2A2A30;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+}
+@media (max-width: 1366px) {
+  .d-sidebar { width: 200px; }
+}
+@media (min-width: 1920px) {
+  .d-sidebar { width: 240px; }
+}
+@media (min-width: 2560px) {
+  .d-sidebar { width: 260px; }
+}
+
+/* ── Dashboard root (viewport-locked, no scroll) ────────────── */
+.dash-root {
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  gap: 10px;
+}
+@media (max-width: 1366px) {
+  .dash-root { padding: 8px 10px; gap: 8px; }
+}
+@media (min-width: 1600px) {
+  .dash-root { padding: 12px 16px; gap: 11px; }
+}
+@media (min-width: 1920px) {
+  .dash-root { padding: 14px 22px; gap: 13px; }
+}
+@media (min-width: 2560px) {
+  .dash-root { padding: 18px 28px; gap: 16px; }
+}
+
+/* ── Stats row (4 equal cards) ──────────────────────────────── */
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  flex-shrink: 0;
+  gap: 10px;
+}
+@media (max-width: 1366px) {
+  .dash-stats { gap: 8px; }
+}
+@media (min-width: 1920px) {
+  .dash-stats { gap: 13px; }
+}
+@media (min-width: 2560px) {
+  .dash-stats { gap: 16px; }
+}
+
+/* ── 3-column main grid ─────────────────────────────────────── */
+.dash-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr 0.9fr;
+  gap: 10px;
+}
+@media (max-width: 1366px) {
+  .dash-grid { grid-template-columns: 1fr 1fr 0.88fr; gap: 8px; }
+}
+@media (min-width: 1600px) {
+  .dash-grid { gap: 11px; }
+}
+@media (min-width: 1920px) {
+  .dash-grid { grid-template-columns: 1fr 1.08fr 0.92fr; gap: 13px; }
+}
+@media (min-width: 2560px) {
+  .dash-grid { grid-template-columns: 1fr 1.1fr 0.9fr; gap: 16px; }
+}
+
+/* ── Column flex containers ─────────────────────────────────── */
+.dash-col {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  gap: 10px;
+}
+@media (max-width: 1366px) {
+  .dash-col { gap: 8px; }
+}
+@media (min-width: 1920px) {
+  .dash-col { gap: 13px; }
+}
+@media (min-width: 2560px) {
+  .dash-col { gap: 16px; }
+}
+
+/* ── Stat card values — scale at large displays ─────────────── */
+@media (min-width: 1920px) {
+  .dash-stat-value { font-size: 19px !important; }
+  .dash-stat-label { font-size: 9px !important; }
+}
+@media (min-width: 2560px) {
+  .dash-stat-value { font-size: 22px !important; }
+  .dash-stat-label { font-size: 10px !important; }
+}
+
+/* ── Content page wrapper (scrollable pages) ────────────────── */
+.page-root {
+  padding: 24px 28px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+@media (max-width: 1366px) {
+  .page-root { padding: 16px 18px; }
+}
+@media (min-width: 1920px) {
+  .page-root { padding: 28px 36px; max-width: 1600px; }
+}
+@media (min-width: 2560px) {
+  .page-root { padding: 36px 48px; max-width: 2200px; }
+}
+
+/* ── Products grid ──────────────────────────────────────────── */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+}
+@media (max-width: 1366px) {
+  .products-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+}
+@media (min-width: 1920px) {
+  .products-grid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+}
+@media (min-width: 2560px) {
+  .products-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px; }
+}
+
+/* ── Jewellery grid ─────────────────────────────────────────── */
+.jewellery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+}
+@media (max-width: 1366px) {
+  .jewellery-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+}
+@media (min-width: 1920px) {
+  .jewellery-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+}
+@media (min-width: 2560px) {
+  .jewellery-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; }
+}
+
+/* ── Products filter sidebar ────────────────────────────────── */
+.products-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+@media (max-width: 1366px) {
+  .products-layout { grid-template-columns: 190px 1fr; gap: 16px; }
+}
+@media (min-width: 1920px) {
+  .products-layout { grid-template-columns: 240px 1fr; gap: 28px; }
+}
+
+/* ── Jewellery layout ───────────────────────────────────────── */
+.jewellery-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+}
+@media (max-width: 1366px) {
+  .jewellery-layout { grid-template-columns: 210px 1fr; gap: 16px; }
+}
+@media (min-width: 1920px) {
+  .jewellery-layout { grid-template-columns: 260px 1fr; gap: 28px; }
+}
+
+/* ── Transactions page ──────────────────────────────────────── */
+.tx-page-root {
+  padding: 24px 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+@media (max-width: 1366px) {
+  .tx-page-root { padding: 16px 18px; }
+}
+@media (min-width: 1920px) {
+  .tx-page-root { padding: 28px 36px; max-width: 1500px; }
+}
+@media (min-width: 2560px) {
+  .tx-page-root { padding: 36px 48px; max-width: 2000px; }
+}
+
+/* ── Market / Portfolio page ────────────────────────────────── */
+.market-page-root {
+  padding: 24px 28px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+@media (max-width: 1366px) {
+  .market-page-root { padding: 16px 18px; }
+}
+@media (min-width: 1920px) {
+  .market-page-root { padding: 28px 36px; max-width: 1600px; }
+}
+@media (min-width: 2560px) {
+  .market-page-root { padding: 36px 48px; max-width: 2200px; }
+}
+
+/* ── Delivery / Trade pages ─────────────────────────────────── */
+.trade-page-root {
+  padding: 28px 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+@media (max-width: 1366px) {
+  .trade-page-root { padding: 18px 20px; }
+}
+@media (min-width: 1920px) {
+  .trade-page-root { padding: 32px 40px; max-width: 1300px; }
+}
+
+/* ── Sidebar nav item scaling ───────────────────────────────── */
+@media (max-width: 1366px) {
+  .d-sidebar .sidebar-logo { font-size: 18px !important; }
+  .d-sidebar .sidebar-portfolio-value { font-size: 16px !important; }
+  .d-sidebar .sidebar-nav-label { font-size: 12px !important; }
+}
+@media (min-width: 2560px) {
+  .d-sidebar .sidebar-logo { font-size: 24px !important; }
+  .d-sidebar .sidebar-portfolio-value { font-size: 23px !important; }
+  .d-sidebar .sidebar-nav-label { font-size: 14px !important; }
+}
